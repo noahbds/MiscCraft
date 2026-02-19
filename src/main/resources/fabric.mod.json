@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "miscm",
+	"id": "misccraft",
 	"version": "${version}",
-	"name": "Miscm",
+	"name": "MiscCraft",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
 		"Me!"
@@ -12,33 +12,27 @@
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/miscm/icon.png",
+	"icon": "assets/misccraft/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"noahbds.miscm.Miscm"
+			"noahbds.miscm.MiscCraft"
 		],
 		"client": [
-			"noahbds.miscm.MiscmClient"
-		],
-		"fabric-datagen": [
-			"noahbds.miscm.MiscmDataGenerator"
+			"noahbds.miscm.MiscCraftClient"
 		]
 	},
 	"mixins": [
-		"miscm.mixins.json",
+		"misccraft.mixins.json",
 		{
-			"config": "miscm.client.mixins.json",
+			"config": "misccraft.client.mixins.json",
 			"environment": "client"
 		}
 	],
 	"depends": {
-		"fabricloader": ">=0.18.2",
+		"fabricloader": ">=0.18.4",
 		"minecraft": "~1.21.11",
 		"java": ">=21",
 		"fabric-api": "*"
-	},
-	"suggests": {
-		"another-mod": "*"
 	}
 }
