@@ -1,4 +1,4 @@
-package noahbds.miscm.mixin.client;
+package noahbds.miscm.client.mixin;
 
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;

@@ -1,4 +1,4 @@
-package noahbds.miscm;
+package noahbds.miscm.client;
 
 import net.fabricmc.api.ClientModInitializer;
 
